@@ -14,7 +14,7 @@ This project is a 2D clicker game developed within a single day using the **Godo
 
 ## Overview
 
-The game begins in a dark, minimalist environment. As the player gathers resources from a central monolith and acquires upgrades, the game's atmosphere undergoes a fundamental shift. High-value "Solar Stones" accelerate progress but introduce radiation, which gradually increases the game's brightness and visual intensity, leading to a critical systemic collapse.
+The game begins in a minimalist environment. As the player gathers resources from a stone and acquires upgrades, the game's atmosphere undergoes a fundamental shift. High-value "Solar" accelerate progress but introduce radiation, which gradually increases the game's brightness and visual intensity, leading to a critical systemic collapse.
 
 ---
 
@@ -22,13 +22,13 @@ The game begins in a dark, minimalist environment. As the player gathers resourc
 
 - **Dynamic Visual Evolution:** Real-time environment manipulation using `WorldEnvironment` (Glow and Brightness adjustments) based on radiation levels.
 - **Responsive UI/UX:** Implemented "juice" mechanics, including screen shake, dynamic font scaling, and UI vibration synchronized with resource acquisition.
-- **Economy System:** 20 distinct upgrade tiers with exponential scaling to balance progression difficulty.
+- **Economy System:** 20 distinct upgrades with exponential scaling to balance progression difficulty.
 
 ---
 
 ## Endings
 
-- **Final Choice:** A final decision-making mechanic where the player must choose between systemic preservation or total radiation-induced collapse.
+- **Final Choice:** A final decision-making mechanic where the player must choose between galaxy preservation or total radiation-induced collapse.
 - **Multi-Platform Support:** Fully compatible with Web, Android, Windows, and Linux.
 - **Audio Integration:** Contextual sound effects for clicking, purchasing, and solar events.
 
@@ -39,7 +39,6 @@ The game begins in a dark, minimalist environment. As the player gathers resourc
 ![Completed](https://img.shields.io/badge/Completed%20(1--Day%20Jam)-239120?style=flat)
 
 - **Completed:** Core loop, 20-tier upgrade system, radiation-based visual scaling, audio system, and final choice mechanics.
-- **Future Considerations:** Narrative expansion and procedural background shaders were excluded due to the one-day development constraint.
 
 ---
 
